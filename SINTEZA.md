@@ -28,7 +28,7 @@ TrustNet este un serviciu independent de reputație multidimensională, reutiliz
 ## 2. Modelarea domeniului — TrustNet
 
 **Autor:** Petcu Andreea Elena  
-**Status:** În lucru  
+**Status:** Finalizat  
 **Discuție:** [Modelarea domeniului — GitHub Discussions #5](https://github.com/Olympians-AMSS/TrustNet/discussions/5)  
 **Contribuție completă:** [Deschide documentul](dosar/modelarea_domeniului.md)
 
