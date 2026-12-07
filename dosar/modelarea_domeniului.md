@@ -2,7 +2,7 @@
 
 Autor: Petcu Andreea Elena  
 Discuție: [Modelarea domeniului — GitHub Discussions #5](https://github.com/Olympians-AMSS/TrustNet/discussions/5)  
-Status: În lucru
+Status: Finalizat
 
 <!-- SINTEZA:START -->
 ## Formularea problemei și modelarea domeniului — TrustNet
