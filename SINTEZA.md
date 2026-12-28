@@ -7,7 +7,7 @@
 
 1. [Specificații TrustNet](dosar/specificatii.md)
 2. [Modelarea domeniului — TrustNet](dosar/modelare-domeniu.md)
-3. [Contracte si invarianti](dosar/contracte%20si%20invarianti.md)
+3. [Contracte invarianti](dosar/contracte-invarianti.md)
 
 ## 1. Specificații TrustNet
 
@@ -44,12 +44,12 @@ Problema abordată este lipsa unei reputații reutilizabile între platforme, ca
 - Reputația este derivată din ratingurile curente eligibile: mediană și număr de evaluatori distincți pentru fiecare dimensiune, fără scor general. Datele individuale și acordurile sunt private.
 - Modelul conceptual precizează identitatea, relațiile, cardinalitățile și regulile domeniului, fără a prescrie clase de implementare, structuri de stocare sau tehnologii. Ambiguitățile privind restaurarea, suspendarea și unificarea competențelor rămân de clarificat.
 
-## 3. Contracte si invarianti
+## 3. Contracte invarianti
 
 **Autor:** Iorga Iustin Nicolae  
 **Status:** In lucru  
 **Discuție:** (https://github.com/Olympians-AMSS/TrustNet/discussions/6)  
-**Contribuție completă:** [Deschide documentul](dosar/contracte%20si%20invarianti.md)
+**Contribuție completă:** [Deschide documentul](dosar/contracte-invarianti.md)
 
 ## Scop și delimitare
 
