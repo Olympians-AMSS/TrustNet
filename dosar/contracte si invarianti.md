@@ -1,16 +1,20 @@
 ﻿# 3. Contracte și invarianți – TrustNet
 
-**Autor:** [Numele autorului]  
-**Proiect:** [Link către proiect / discuția GitHub]  
-**Status:** În lucru
+Autor: Iorga Iustin Nicolae  
+Discuție: (https://github.com/Olympians-AMSS/TrustNet/discussions/6)
+Status: In lucru
 
-## 3.1. Scop și delimitare
+<!-- SINTEZA:START -->
+
+## Scop și delimitare
 
 Acest capitol definește condițiile pe care operațiile TrustNet trebuie să le respecte și proprietățile care trebuie să rămână adevărate pentru datele sistemului. Contractele descriu precondițiile și postcondițiile operațiilor, iar invarianții exprimă regulile permanente ale domeniului.
 
 Analiza se bazează pe specificațiile funcționale și nefuncționale TrustNet și pe modelul domeniului. Nu descrie arhitectura componentelor, succesiunea interacțiunilor dintre acestea, diagrame de stări sau strategii de testare. Aceste aspecte sunt tratate în capitolele dedicate comportamentului și validării.
 
-## 3.2. Contractele operațiilor principale
+<!-- SINTEZA:END -->
+
+## Contractele operațiilor principale
 
 În tabel, „actor” desemnează persoana, echipa, organizația sau agentul AI identificat în TrustNet. Un actor poate participa la acorduri și poate primi evaluări; emiterea evaluărilor este permisă numai actorilor cu identitate verificată, care nu sunt agenți AI.
 
@@ -33,7 +37,7 @@ Analiza se bazează pe specificațiile funcționale și nefuncționale TrustNet 
 - Anularea unui acord necesită unanimitatea participanților, inclusiv atunci când unul dintre conturi a devenit inaccesibil.
 - Suspendarea unui acord sau a drepturilor din motive de securitate nu trebuie tratată automat ca anulare. Efectul suspendării unei chei compromise asupra ratingurilor existente necesită clarificare conform specificației.
 
-## 3.3. Invarianții domeniului
+## Invarianții domeniului
 
 Invarianții de mai jos trebuie respectați de orice operație care modifică sau consultă datele TrustNet.
 
@@ -70,7 +74,7 @@ Invarianții de mai jos trebuie respectați de orice operație care modifică sa
 20. **Revocarea delegării afectează operațiile viitoare.** Ea nu anulează acordurile sau ratingurile deja confirmate.
 21. **Dezactivarea unui cont oprește operațiile noi și ascunde reputația actorului**, dar nu șterge automat ratingurile acordate altor actori.
 
-## 3.4. Justificarea unor decizii
+## Justificarea unor decizii
 
 - **Un singur rating curent per evaluator și dimensiune** împiedică multiplicarea influenței unui evaluator prin încheierea mai multor acorduri cu aceeași persoană. Istoricul păstrează versiunile anterioare fără ca acestea să conteze simultan în reputația publică.
 - **Imuabilitatea acordului** păstrează legătura dintre acceptul participanților și competențele pentru care pot fi acordate evaluări. O competență nouă necesită un acord nou.
