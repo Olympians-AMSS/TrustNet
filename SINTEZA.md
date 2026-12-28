@@ -48,11 +48,15 @@ Problema abordată este lipsa unei reputații reutilizabile între platforme, ca
 
 **Autor:** Iorga Iustin Nicolae  
 **Status:** In lucru  
-**Discuție:** (https://github.com/Olympians-AMSS/TrustNet/discussions/6)  
+**Discuție:** [Contracte și Invarianți — GitHub Discussions #6](https://github.com/Olympians-AMSS/TrustNet/discussions/6)  
 **Contribuție completă:** [Deschide documentul](dosar/contracte-invarianti.md)
 
-## Scop și delimitare
+## Contracte și Invarianți — TrustNet
 
-Acest capitol definește condițiile pe care operațiile TrustNet trebuie să le respecte și proprietățile care trebuie să rămână adevărate pentru datele sistemului. Contractele descriu precondițiile și postcondițiile operațiilor, iar invarianții exprimă regulile permanente ale domeniului.
-
-Analiza se bazează pe specificațiile funcționale și nefuncționale TrustNet și pe modelul domeniului. Nu descrie arhitectura componentelor, succesiunea interacțiunilor dintre acestea, diagrame de stări sau strategii de testare. Aceste aspecte sunt tratate în capitolele dedicate comportamentului și validării.
+- Eligibilitatea evaluărilor: doar participanții unui acord confirmat pot emite ratinguri, în termen de 24 de luni de la confirmarea acestuia.
+- Integritatea acordurilor: fiecare participant își exprimă consimțământul printr-o semnătură criptografică distinctă, aplicată asupra acelorași date contractuale.
+- Unicitatea ratingurilor: un evaluator poate avea un singur rating curent pentru un anumit utilizator și o anumită dimensiune de evaluare.
+- Controlul evaluărilor: ratingurile pot fi modificate sau retrase doar cât timp dreptul de evaluare este valabil.
+- Trasabilitatea modificărilor: versiunile anterioare ale ratingurilor sunt păstrate într-un istoric privat, cu posibilitatea restaurării în condițiile stabilite.
+- Reguli de reputație: reputația este calculată pe baza medianei ratingurilor valide, cu pondere egală pentru fiecare evaluator distinct, fără a genera un scor global.
+- Gestionarea excepțiilor: suspendarea, anularea acordurilor și invalidarea ratingurilor respectă reguli clare, pentru a proteja corectitudinea și integritatea sistemului.
