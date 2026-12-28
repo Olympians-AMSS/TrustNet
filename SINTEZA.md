@@ -6,7 +6,8 @@
 ## Cuprins
 
 1. [Specificații TrustNet](dosar/specificatii.md)
-2. [Modelarea domeniului — TrustNet](dosar/modelarea_domeniului.md)
+2. [Modelarea domeniului — TrustNet](dosar/modelare-domeniu.md)
+3. [Contracte invarianti](dosar/contracte-invarianti.md)
 
 ## 1. Specificații TrustNet
 
@@ -30,7 +31,7 @@ TrustNet este un serviciu independent de reputație multidimensională, reutiliz
 **Autor:** Petcu Andreea Elena  
 **Status:** Finalizat  
 **Discuție:** [Modelarea domeniului — GitHub Discussions #5](https://github.com/Olympians-AMSS/TrustNet/discussions/5)  
-**Contribuție completă:** [Deschide documentul](dosar/modelarea_domeniului.md)
+**Contribuție completă:** [Deschide documentul](dosar/modelare-domeniu.md)
 
 ## Formularea problemei și modelarea domeniului — TrustNet
 
@@ -42,3 +43,16 @@ Problema abordată este lipsa unei reputații reutilizabile între platforme, ca
 - Dreptul de evaluare și relevanța ratingului sunt perioade distincte de 24 de luni, calculate de la confirmarea acordului, respectiv emiterea notei.
 - Reputația este derivată din ratingurile curente eligibile: mediană și număr de evaluatori distincți pentru fiecare dimensiune, fără scor general. Datele individuale și acordurile sunt private.
 - Modelul conceptual precizează identitatea, relațiile, cardinalitățile și regulile domeniului, fără a prescrie clase de implementare, structuri de stocare sau tehnologii. Ambiguitățile privind restaurarea, suspendarea și unificarea competențelor rămân de clarificat.
+
+## 3. Contracte invarianti
+
+**Autor:** Iorga Iustin Nicolae  
+**Status:** In lucru  
+**Discuție:** (https://github.com/Olympians-AMSS/TrustNet/discussions/6)  
+**Contribuție completă:** [Deschide documentul](dosar/contracte-invarianti.md)
+
+## Scop și delimitare
+
+Acest capitol definește condițiile pe care operațiile TrustNet trebuie să le respecte și proprietățile care trebuie să rămână adevărate pentru datele sistemului. Contractele descriu precondițiile și postcondițiile operațiilor, iar invarianții exprimă regulile permanente ale domeniului.
+
+Analiza se bazează pe specificațiile funcționale și nefuncționale TrustNet și pe modelul domeniului. Nu descrie arhitectura componentelor, succesiunea interacțiunilor dintre acestea, diagrame de stări sau strategii de testare. Aceste aspecte sunt tratate în capitolele dedicate comportamentului și validării.
