@@ -6,7 +6,8 @@
 ## Cuprins
 
 1. [Specificații TrustNet](dosar/specificatii.md)
-2. [Modelarea domeniului — TrustNet](dosar/modelarea_domeniului.md)
+2. [Contracte si invarianti](dosar/contracte%20si%20invarianti.md)
+3. [Modelarea domeniului — TrustNet](dosar/modelarea_domeniului.md)
 
 ## 1. Specificații TrustNet
 
@@ -25,7 +26,20 @@ TrustNet este un serviciu independent de reputație multidimensională, reutiliz
 - Reputația publică afișează, pe fiecare caracteristică sau competență, **mediana** și **numărul evaluatorilor**, fără prag minim și fără scor general. Acordurile și evaluările individuale rămân private.
 - Sunt prevăzute integrarea cu platforme externe, API public de reputație, istoric privat pentru restaurarea evaluărilor și măsuri împotriva fraudelor.
 
-## 2. Modelarea domeniului — TrustNet
+## 2. Contracte si invarianti
+
+**Autor:** Iorga Iustin Nicolae  
+**Status:** In lucru  
+**Discuție:** (https://github.com/Olympians-AMSS/TrustNet/discussions/6)  
+**Contribuție completă:** [Deschide documentul](dosar/contracte%20si%20invarianti.md)
+
+## Scop și delimitare
+
+Acest capitol definește condițiile pe care operațiile TrustNet trebuie să le respecte și proprietățile care trebuie să rămână adevărate pentru datele sistemului. Contractele descriu precondițiile și postcondițiile operațiilor, iar invarianții exprimă regulile permanente ale domeniului.
+
+Analiza se bazează pe specificațiile funcționale și nefuncționale TrustNet și pe modelul domeniului. Nu descrie arhitectura componentelor, succesiunea interacțiunilor dintre acestea, diagrame de stări sau strategii de testare. Aceste aspecte sunt tratate în capitolele dedicate comportamentului și validării.
+
+## 3. Modelarea domeniului — TrustNet
 
 **Autor:** Petcu Andreea Elena  
 **Status:** Finalizat  
